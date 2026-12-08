@@ -1,0 +1,6 @@
+{
+  "name": "Amasando Bakehouse - Pastelería Artesanal & Café",
+  "description": "PWA instalable de alta pastelería artesanal y cafetería con gestión multi-sede en Huancayo para pedidos delivery, mesas QR, cocina KDS y reportes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

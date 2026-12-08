@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>Amasando Bakehouse - Pastelería Artesanal & Café</title>
+    <meta name="description" content="Alta pastelería artesanal, galletas Dubai, bollería y café de especialidad en Huancayo. Pide delivery directo o explora nuestra carta digital." />
+    
+    <!-- OpenGraph & Twitter -->
+    <meta property="og:title" content="Amasando Bakehouse - Pastelería Artesanal & Café" />
+    <meta property="og:description" content="Alta pastelería artesanal, galletas Dubai, bollería y café de especialidad en Huancayo. Pide delivery directo o explora nuestra carta digital." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/pwa-512x512.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Amasando Bakehouse - Pastelería Artesanal & Café" />
+    <meta name="twitter:description" content="Alta pastelería artesanal, galletas Dubai y café de especialidad en Huancayo." />
+    <meta name="twitter:image" content="/pwa-512x512.png" />
+
+    <!-- PWA & Mobile Web App meta tags -->
+    <meta name="theme-color" content="#983255" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Amasando" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png" />
+    
+    <!-- Google Fonts: Fraunces (artisan luxury display) & Plus Jakarta Sans (readable body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Synchronous early capture of beforeinstallprompt -->
+    <script>
+      window.__pwaInstallPrompt = null;
+      window.addEventListener('beforeinstallprompt', function(e) {
+        e.preventDefault();
+        window.__pwaInstallPrompt = e;
+        window.dispatchEvent(new CustomEvent('pwa-prompt-available'));
+      });
+      window.addEventListener('appinstalled', function() {
+        window.__pwaInstallPrompt = null;
+        window.dispatchEvent(new CustomEvent('pwa-app-installed'));
+      });
+    </script>
+  </head>
+  <body class="bg-[#FDF6F9] text-[#3D1223] antialiased selection:bg-[#983255]/20 selection:text-[#3D1223] overflow-x-hidden">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
